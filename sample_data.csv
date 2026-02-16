@@ -1,0 +1,31 @@
+date,category,product,sales,quantity
+2026-01-01,Electronics,Wireless Earbuds,15800,3
+2026-01-01,Electronics,USB-C Cable,2980,12
+2026-01-01,Books,Python Guide,3200,5
+2026-01-02,Electronics,Wireless Earbuds,15800,2
+2026-01-02,Home,Desk Lamp,4500,4
+2026-01-02,Books,AI Textbook,4800,3
+2026-01-03,Electronics,Keyboard,8900,2
+2026-01-03,Home,Storage Box,1200,8
+2026-01-03,Books,Python Guide,3200,4
+2026-01-04,Electronics,Mouse,3500,6
+2026-01-04,Home,Desk Lamp,4500,3
+2026-01-04,Books,Web Dev Book,2800,7
+2026-01-05,Electronics,USB-C Cable,2980,15
+2026-01-05,Electronics,Wireless Earbuds,15800,4
+2026-01-05,Home,Storage Box,1200,10
+2026-01-06,Books,AI Textbook,4800,2
+2026-01-06,Electronics,Keyboard,8900,3
+2026-01-06,Home,Desk Lamp,4500,5
+2026-01-07,Electronics,Mouse,3500,4
+2026-01-07,Books,Python Guide,3200,6
+2026-01-07,Home,Storage Box,1200,12
+2026-01-08,Electronics,Wireless Earbuds,15800,5
+2026-01-08,Electronics,USB-C Cable,2980,8
+2026-01-08,Books,Web Dev Book,2800,3
+2026-01-09,Home,Desk Lamp,4500,6
+2026-01-09,Electronics,Keyboard,8900,1
+2026-01-09,Books,AI Textbook,4800,4
+2026-01-10,Electronics,Mouse,3500,5
+2026-01-10,Home,Storage Box,1200,9
+2026-01-10,Books,Python Guide,3200,8
